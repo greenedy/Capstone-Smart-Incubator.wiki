@@ -1,4 +1,4 @@
-# Welcome to the Capstone-Smart-Incubator wiki!
+# Welcome to the Smart-Incubator wiki!
 
 **Project Idea:** Smart Incubator for Exotics
 
