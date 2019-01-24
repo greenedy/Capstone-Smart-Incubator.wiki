@@ -11,7 +11,7 @@ IoT Outlet Relay:
 FF Jumper Cables
 * https://www.buyapi.ca/product/40-x-jumper-cable-for-arduino-20cm/
 
-Environmental Regulation Controller
+Environmental Regulation Controller(An existing Environmental Regulation System that we will use for reference)
 * https://github.com/kizniche/Mycodo
 
 Incubator
