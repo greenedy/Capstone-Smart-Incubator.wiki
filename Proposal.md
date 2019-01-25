@@ -5,7 +5,7 @@
 | Name  | Student Number | Email Address |
 | ------------- | ------------- | ------------- |
 | Dylan Greene  | 7865198  | dgree104@uottawa.ca  |
-| Jessica Zhan  | 8135145  | jzhan289@uottwa.ca  |
+| Jessica Zhan  | 8135145  | jzhan289@uottawa.ca  |
 
 | Role  | Member |
 | ------------- | ------------- |
