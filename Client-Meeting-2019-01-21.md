@@ -1,4 +1,4 @@
-## Participants: Dustin(Stakeholder), Jessica, Dylan
+## Participants: Dustin(Client), Jessica, Dylan
 
 1. Explain what you currently do with incubators
    * Incubates Ball python eggs
