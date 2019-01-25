@@ -2,6 +2,7 @@
 
 ### Project:
 [Proposal](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Proposal)
+[Incubator Build](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Incubator-Build)
 
 ### Meetings:
 
