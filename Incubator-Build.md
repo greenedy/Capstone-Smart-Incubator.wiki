@@ -18,3 +18,4 @@ Incubator
 * http://www.slytherinhousecornsnakes.com/raspberry-pi-incubator
 
 
+![Incubator sketch](https://i.imgur.com/Odbjt93.jpg)
