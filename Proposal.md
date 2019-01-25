@@ -43,4 +43,4 @@ Open market
 
 
 ### Initial Plans for first release
-
+Have a web interface that at least shows values from the incubator sensors
