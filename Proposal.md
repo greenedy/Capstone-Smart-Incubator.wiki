@@ -39,8 +39,5 @@ Open market
 
 ![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
 
-### Engineering Challenges/Risks
-
-
 ### Initial Plans for first release
 Have a web interface that at least shows values from the incubator sensors
