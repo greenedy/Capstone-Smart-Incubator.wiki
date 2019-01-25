@@ -35,7 +35,7 @@ Open market
 ### Expected/anticipated Architecture
 * Python
 * Flask
-* AngularJS
+* Vue.js
 
 ![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
 
