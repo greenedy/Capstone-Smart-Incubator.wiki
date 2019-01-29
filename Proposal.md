@@ -40,10 +40,10 @@ Open market
 * Flask
 * Vue.js
 
+![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
+
 ### Tools
 * PyCharm IDE
-
-![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
 
 ### Initial Plans for first release
 Have a web interface that at least shows values from the incubator sensors
