@@ -40,6 +40,9 @@ Open market
 * Flask
 * Vue.js
 
+### Tools
+* PyCharm IDE
+
 ![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
 
 ### Initial Plans for first release
