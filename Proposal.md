@@ -38,12 +38,13 @@ Open market
 ### Expected/anticipated Architecture
 * Python
 * Flask
-* Vue.js
+* mySQL database
 
 ![Diagram of architecture](https://i.imgur.com/fkkpZob.jpg)
 
 ### Tools
 * PyCharm IDE
+* mySQL Workbench
 
 ### Initial Plans for first release
 Have a web interface that at least shows values from the incubator sensors
