@@ -7,4 +7,6 @@
 
 ### Meetings:
 
-[Client Meeting 1 - 2019/01/21](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-Meeting-2019-01-21)
+[Client Meeting - 2019/01/21](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-Meeting-2019-01-21)
+[Team Meeting - 2019/01/28](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-01-28)
+[Team Meeting - 2019/02/04](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-02-04)
