@@ -7,7 +7,7 @@
 
 [UI Mockups](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/UI-Mockups)
 
-[Requirements]()
+[Requirements](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Requirements)
 
 ### Meetings:
 
