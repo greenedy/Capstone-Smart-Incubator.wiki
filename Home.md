@@ -23,3 +23,6 @@
 
 [Team Meeting - 2019/03/01](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-03-01)
 
+[Team Meeting - 2019/03/11](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-03-11
+
+[Client Meeting - 2019/03/17](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-Meeting-2019-03-17
