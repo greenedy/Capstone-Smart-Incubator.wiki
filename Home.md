@@ -1,5 +1,7 @@
 # Welcome to the Smart-Incubator wiki!
 
+https://absorbing-angelfish-8369.dataplicity.io/login
+
 ### Project:
 [Proposal](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Proposal)
 
