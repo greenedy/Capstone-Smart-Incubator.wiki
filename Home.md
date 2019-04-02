@@ -9,6 +9,8 @@ https://absorbing-angelfish-8369.dataplicity.io/login
 
 [UI Mockups](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/UI-Mockups)
 
+[Architecture](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Architecture)
+
 [Requirements](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Requirements)
 
 ### Meetings:
