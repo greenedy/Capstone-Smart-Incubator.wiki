@@ -1,1 +1,1 @@
-.
+![Architecture Diagram](https://raw.githubusercontent.com/greenedy/Capstone-Smart-Incubator/master/MockupImages/arch.png)
