@@ -27,8 +27,12 @@ https://absorbing-angelfish-8369.dataplicity.io/login
 
 [Team Meeting - 2019/03/01](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-03-01)
 
-
 [Team Meeting - 2019/03/11](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-03-11)
 
-
 [Client Meeting - 2019/03/17](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-Meeting-2019-03-17)
+
+[Team Meeting - 2019/03/18](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-03-18)
+
+[Team Meeting - 2019/04/01](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-04-01)
+
+
