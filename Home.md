@@ -13,6 +13,8 @@ Trello: https://trello.com/b/ypTPn3Jc/smart-incubator
 
 [Architecture](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Architecture)
 
+[Technologies](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Technologies)
+
 [Requirements](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Requirements)
 
 ### Meetings:
