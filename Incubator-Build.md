@@ -19,3 +19,5 @@ Incubator
 
 
 ![Incubator sketch](https://i.imgur.com/Odbjt93.jpg)
+
+![Incubator Diagram](https://i.imgur.com/OqBH4c6.png)
