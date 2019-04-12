@@ -1,3 +1,14 @@
+# User wants
+
+* Incubator must reach and maintain stable temperature requirements
+* Must be accessible and controllable online through a web browser
+* Accessible on desktop/phone/tablet
+* Must be able to successfully hatch various exotic and common livestock
+* Easy to use with simple UI
+* Display live temperature and humidity
+* Display graph of temperature/humidity changes over time
+* Able to save and use preset configurations for incubating
+
 # Use Cases
 
 ### **UC-1: Login**
