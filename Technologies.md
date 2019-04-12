@@ -1,0 +1,6 @@
+* Github(https://github.com/features)
+* RasberryPi and Raspbian(https://www.raspberrypi.org/)
+* JetBrains Pycharm Community Edition(https://www.jetbrains.com/pycharm/) with Python(https://www.python.org/) and Flask(http://flask.pocoo.org/) 
+* MySql database(https://www.mysql.com/) and Mysql Workbench(https://www.mysql.com/products/workbench/)
+* HTML/Javascript using Bootstrap(https://getbootstrap.com/), Chart.js(https://www.chartjs.org/) and JQuery(https://jquery.com/) 
+* Dataplicity(https://www.dataplicity.com/)
