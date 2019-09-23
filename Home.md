@@ -41,3 +41,4 @@ Trello: https://trello.com/b/ypTPn3Jc/smart-incubator
 
 [Client UI Feedback/Demo - 2019/04/10](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-UI-Feedback-Demo-2019-04-10)
 
+[Team Meeting - 2019/09/09](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-09-09)
