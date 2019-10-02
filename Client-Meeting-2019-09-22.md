@@ -1,0 +1,1 @@
+* Discussed upcoming features(pre-configured configurations, led display, mobile friendly)
