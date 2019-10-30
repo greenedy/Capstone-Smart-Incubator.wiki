@@ -51,7 +51,7 @@ Trello: https://trello.com/b/ypTPn3Jc/smart-incubator
 
 [Team Meeting - 2019/09/30](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-09-30)
 
-[Team Meeting - 2019/10/7](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-10-07)
+[Team Meeting - 2019/10/07](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Team-Meeting-2019-10-07)
 
 [Client Meeting - 2019/10/20](https://github.com/greenedy/Capstone-Smart-Incubator/wiki/Client-Meeting-2019-10-20)
 
