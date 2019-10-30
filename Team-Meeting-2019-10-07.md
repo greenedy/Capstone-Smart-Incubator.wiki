@@ -1,0 +1,3 @@
+- Created data directory
+- Fixed js not working on IOS
+- Reading week is next week no meeting/studying
