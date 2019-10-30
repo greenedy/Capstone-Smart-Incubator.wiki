@@ -1,0 +1,2 @@
+- Discussed presentation next week
+- Work on email notifications
