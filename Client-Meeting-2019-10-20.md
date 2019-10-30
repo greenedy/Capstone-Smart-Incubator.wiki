@@ -1,0 +1,4 @@
+- Client has tested
+- Have saved configurations display there temperature and humidity values in the table
+- Add more preconfigured configurations
+- Clear all notifications button
