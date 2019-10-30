@@ -1,0 +1,2 @@
+- Discussed presentation
+- Decided to create the incubator a gmail account to send emails from
