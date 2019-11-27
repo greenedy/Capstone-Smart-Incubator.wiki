@@ -1,0 +1,1 @@
+- Discussed email format
